@@ -8,7 +8,7 @@ An original action RPG mod for Minecraft: Java Edition, with its own hand-built 
 
 - **A hand-built world** that replaces the Overworld in its own game instance. Your regular worlds are not touched.
 - **Skill-based combat** with stamina, dodging, blocking, parrying and counter hits.
-- **Light that changes people.** Enemies can become allies when their district is lit, and allies can become enemies when it goes dark.
+- **A world that reacts to you.** Your choices change places and the people in them.
 - **Character builds** based on six stats, with no level limit.
 - **Co-op** for 2-4 players. The game is balanced for solo play first.
 - **Its own menu, music and interface**, in English and Polish.
